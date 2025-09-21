@@ -1,0 +1,12 @@
+Flask
+Flask-Cors
+gunicorn
+google-cloud-storage
+google-generativeai
+sentence-transformers
+faiss-cpu
+langchain
+langchain_community
+pypdf
+numpy
+google-auth

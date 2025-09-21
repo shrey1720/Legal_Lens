@@ -1,0 +1,8 @@
+[
+  {
+    "origin": ["https://legal-document-3c1fb.web.app"],
+    "method": ["GET", "POST", "PUT", "HEAD", "DELETE"],
+    "maxAgeSeconds": 3600,
+    "responseHeader": ["Content-Type", "Authorization"]
+  }
+]
